@@ -1,337 +1,337 @@
 {
   "sample": false,
-  "analyzed_at": "2026-12-01T06:10:59+03:00",
-  "analyzed_at_utc": "2026-12-01T03:10:59+00:00",
+  "analyzed_at": "2026-12-02T06:19:13+03:00",
+  "analyzed_at_utc": "2026-12-02T03:19:13+00:00",
   "spot_source": "yfinance-BTC-USD",
-  "gld_ratio": 1832.2862,
-  "gld_spot": 32.92,
-  "spot_at_analysis": 60318.86,
-  "atm_iv": 0.6416,
-  "expected_move_1sd": 2437.93,
+  "gld_ratio": 1745.1393,
+  "gld_spot": 34.19,
+  "spot_at_analysis": 59666.31,
+  "atm_iv": 0.5371,
+  "expected_move_1sd": 2018.81,
   "call_wall": {
-    "price": 62297.73,
-    "open_interest": 29540,
-    "gex": 4124363.0
+    "price": 60207.3,
+    "open_interest": 21494,
+    "gex": 7609009.0
   },
   "put_wall": {
-    "price": 58633.16,
-    "open_interest": 42730,
-    "gex": -6695028.0
+    "price": 57589.6,
+    "open_interest": 194263,
+    "gex": -20207126.0
   },
-  "gamma_flip": 63334.8,
+  "gamma_flip": 62649.62,
   "resistances": [
     {
-      "price": 60465.45,
-      "score": 40.2,
-      "open_interest": 12403,
-      "gex": 1733912.0
+      "price": 60207.3,
+      "score": 61.8,
+      "open_interest": 21494,
+      "gex": 7609009.0
     },
     {
-      "price": 62297.73,
-      "score": 78.9,
-      "open_interest": 29540,
-      "gex": 4124363.0
+      "price": 61079.87,
+      "score": 74.2,
+      "open_interest": 32747,
+      "gex": 6454643.0
     },
     {
-      "price": 62756.79,
-      "score": 56.7,
-      "open_interest": 21519,
-      "gex": 3363479.0
+      "price": 61685.12,
+      "score": 28.1,
+      "open_interest": 11218,
+      "gex": 2186338.0
     }
   ],
   "supports": [
     {
-      "price": 59549.3,
-      "score": 41.5,
-      "open_interest": 20674,
-      "gex": -4070900.0
+      "price": 59334.73,
+      "score": 18.0,
+      "open_interest": 34661,
+      "gex": -5603893.0
     },
     {
-      "price": 58633.16,
-      "score": 88.4,
-      "open_interest": 42730,
-      "gex": -6695028.0
+      "price": 57589.6,
+      "score": 92.1,
+      "open_interest": 194263,
+      "gex": -20207126.0
     },
     {
-      "price": 55443.01,
-      "score": 27.7,
-      "open_interest": 11319,
-      "gex": -615092.0
+      "price": 55628.69,
+      "score": 31.3,
+      "open_interest": 48677,
+      "gex": -4635917.0
     }
   ],
-  "front_expiry": "2026-12-01",
-  "next_expiry": "2026-12-02",
+  "front_expiry": "2026-12-02",
+  "next_expiry": "2026-12-03",
   "gex_strikes": [
     {
-      "strike": 55884.73,
-      "net_gex": -613761.0,
-      "front_gex": -116977.0,
-      "next_gex": -33499.0,
-      "call_oi": 16,
-      "put_oi": 11319,
-      "vega_exposure": 7250.0,
-      "change_1d": -257414.0
+      "strike": 54971.89,
+      "net_gex": -922538.0,
+      "front_gex": -13365.0,
+      "next_gex": -20248.0,
+      "call_oi": 230,
+      "put_oi": 12900,
+      "vega_exposure": 21218.0,
+      "change_1d": 171277.0
     },
     {
-      "strike": 56800.87,
-      "net_gex": -2982570.0,
-      "front_gex": -88720.0,
-      "next_gex": -101344.0,
-      "call_oi": 1165,
-      "put_oi": 29498,
-      "vega_exposure": 45409.0,
-      "change_1d": -783925.0
+      "strike": 55844.46,
+      "net_gex": -4578646.0,
+      "front_gex": -76739.0,
+      "next_gex": -31771.0,
+      "call_oi": 612,
+      "put_oi": 48677,
+      "vega_exposure": 77756.0,
+      "change_1d": 2033342.0
     },
     {
-      "strike": 57717.02,
-      "net_gex": -1093815.0,
-      "front_gex": -37475.0,
-      "next_gex": -65557.0,
-      "call_oi": 184,
-      "put_oi": 10171,
-      "vega_exposure": 24493.0,
-      "change_1d": -419241.0
+      "strike": 56717.03,
+      "net_gex": -2426661.0,
+      "front_gex": -188600.0,
+      "next_gex": -64724.0,
+      "call_oi": 2196,
+      "put_oi": 24106,
+      "vega_exposure": 51300.0,
+      "change_1d": 1427374.0
     },
     {
-      "strike": 58633.16,
-      "net_gex": -6611988.0,
-      "front_gex": -1026070.0,
-      "next_gex": -126293.0,
-      "call_oi": 607,
-      "put_oi": 42730,
-      "vega_exposure": 85272.0,
-      "change_1d": -2267541.0
+      "strike": 57589.6,
+      "net_gex": -18087143.0,
+      "front_gex": -492549.0,
+      "next_gex": -178077.0,
+      "call_oi": 15133,
+      "put_oi": 194263,
+      "vega_exposure": 659580.0,
+      "change_1d": 3315103.0
     },
     {
-      "strike": 59549.3,
-      "net_gex": -3854035.0,
-      "front_gex": -1414752.0,
-      "next_gex": -168160.0,
-      "call_oi": 1525,
-      "put_oi": 20674,
-      "vega_exposure": 51859.0,
-      "change_1d": -1782349.0
+      "strike": 58462.16,
+      "net_gex": 3043407.0,
+      "front_gex": -116468.0,
+      "next_gex": -56384.0,
+      "call_oi": 19543,
+      "put_oi": 11193,
+      "vega_exposure": 41410.0,
+      "change_1d": 2012251.0
     },
     {
-      "strike": 60465.45,
-      "net_gex": -21402246.0,
-      "front_gex": -1835486.0,
-      "next_gex": -617416.0,
-      "call_oi": 12403,
-      "put_oi": 188886,
-      "vega_exposure": 677219.0,
-      "change_1d": -16655208.0
+      "strike": 59334.73,
+      "net_gex": 1122083.0,
+      "front_gex": 750979.0,
+      "next_gex": 92465.0,
+      "call_oi": 29562,
+      "put_oi": 34661,
+      "vega_exposure": 155235.0,
+      "change_1d": 2010910.0
     },
     {
-      "strike": 61381.59,
-      "net_gex": 1031157.0,
-      "front_gex": -287901.0,
-      "next_gex": -182823.0,
-      "call_oi": 14308,
-      "put_oi": 7296,
-      "vega_exposure": 27458.0,
-      "change_1d": -454842.0
+      "strike": 60207.3,
+      "net_gex": 5835685.0,
+      "front_gex": -585453.0,
+      "next_gex": 37358.0,
+      "call_oi": 21494,
+      "put_oi": 5934,
+      "vega_exposure": 35276.0,
+      "change_1d": 2965872.0
     },
     {
-      "strike": 62297.73,
-      "net_gex": -888827.0,
-      "front_gex": 509375.0,
-      "next_gex": 137949.0,
-      "call_oi": 29540,
-      "put_oi": 34439,
-      "vega_exposure": 150730.0,
-      "change_1d": 2941916.0
+      "strike": 61079.87,
+      "net_gex": -417243.0,
+      "front_gex": 126315.0,
+      "next_gex": 394541.0,
+      "call_oi": 32747,
+      "put_oi": 44562,
+      "vega_exposure": 186763.0,
+      "change_1d": 1171410.0
     },
     {
-      "strike": 63213.87,
-      "net_gex": 2869814.0,
-      "front_gex": 187851.0,
-      "next_gex": 48166.0,
-      "call_oi": 21519,
-      "put_oi": 3745,
-      "vega_exposure": 28448.0,
-      "change_1d": -178447.0
+      "strike": 61952.44,
+      "net_gex": 1732352.0,
+      "front_gex": 25154.0,
+      "next_gex": -40074.0,
+      "call_oi": 11218,
+      "put_oi": 2611,
+      "vega_exposure": 15984.0,
+      "change_1d": 1029551.0
     },
     {
-      "strike": 64130.02,
-      "net_gex": -1588654.0,
-      "front_gex": 42374.0,
-      "next_gex": 33211.0,
-      "call_oi": 28994,
-      "put_oi": 38879,
-      "vega_exposure": 148952.0,
-      "change_1d": 105762.0
+      "strike": 62825.01,
+      "net_gex": 878643.0,
+      "front_gex": -114796.0,
+      "next_gex": 48236.0,
+      "call_oi": 44014,
+      "put_oi": 39088,
+      "vega_exposure": 169042.0,
+      "change_1d": 604624.0
     },
     {
-      "strike": 65046.16,
-      "net_gex": 702801.0,
-      "front_gex": 19271.0,
-      "next_gex": 25337.0,
-      "call_oi": 10512,
-      "put_oi": 1442,
-      "vega_exposure": 9313.0,
-      "change_1d": 27026.0
+      "strike": 63697.58,
+      "net_gex": 629393.0,
+      "front_gex": 0.0,
+      "next_gex": 36126.0,
+      "call_oi": 6590,
+      "put_oi": 217,
+      "vega_exposure": 8379.0,
+      "change_1d": 337043.0
     }
   ],
   "peak_gex": {
     "front": {
-      "price": 60465.45,
-      "net_gex": -1835486.0
+      "price": 59334.73,
+      "net_gex": 750979.0
     },
     "all": {
-      "price": 60465.45,
-      "net_gex": -21402246.0
+      "price": 57589.6,
+      "net_gex": -18087143.0
     }
   },
   "iv_wall_above": {
     "front": {
-      "price": 60465.45,
-      "vega_exposure": 1537.0
+      "price": 60207.3,
+      "vega_exposure": 1132.0
     },
     "all": {
-      "price": 60465.45,
-      "vega_exposure": 677219.0
+      "price": 61079.87,
+      "vega_exposure": 186763.0
     }
   },
   "iv_wall_below": {
     "front": {
-      "price": 59549.3,
-      "vega_exposure": 1115.0
+      "price": 59334.73,
+      "vega_exposure": 720.0
     },
     "all": {
-      "price": 49471.73,
-      "vega_exposure": 295236.0
+      "price": 57589.6,
+      "vega_exposure": 659580.0
     }
   },
   "top_front": [
     {
       "rank": 1,
-      "price": 60465.45,
-      "net_gex": -1835486.0
+      "price": 59334.73,
+      "net_gex": 750979.0
     },
     {
       "rank": 2,
-      "price": 59549.3,
-      "net_gex": -1414752.0
+      "price": 60207.3,
+      "net_gex": -585453.0
     },
     {
       "rank": 3,
-      "price": 58633.16,
-      "net_gex": -1026070.0
+      "price": 57589.6,
+      "net_gex": -492549.0
     },
     {
       "rank": 4,
-      "price": 62297.73,
-      "net_gex": 509375.0
+      "price": 56717.03,
+      "net_gex": -188600.0
     },
     {
       "rank": 5,
-      "price": 61381.59,
-      "net_gex": -287901.0
+      "price": 61079.87,
+      "net_gex": 126315.0
     },
     {
       "rank": 6,
-      "price": 63213.87,
-      "net_gex": 187851.0
+      "price": 58462.16,
+      "net_gex": -116468.0
     },
     {
       "rank": 7,
-      "price": 55884.73,
-      "net_gex": -116977.0
+      "price": 62825.01,
+      "net_gex": -114796.0
     },
     {
       "rank": 8,
-      "price": 56800.87,
-      "net_gex": -88720.0
+      "price": 55844.46,
+      "net_gex": -76739.0
     },
     {
       "rank": 9,
-      "price": 64130.02,
-      "net_gex": 42374.0
+      "price": 61952.44,
+      "net_gex": 25154.0
     },
     {
       "rank": 10,
-      "price": 57717.02,
-      "net_gex": -37475.0
+      "price": 54971.89,
+      "net_gex": -13365.0
     }
   ],
   "top_next": [
     {
       "rank": 1,
-      "price": 60465.45,
-      "net_gex": -617416.0
+      "price": 61079.87,
+      "net_gex": 394541.0
     },
     {
       "rank": 2,
-      "price": 61381.59,
-      "net_gex": -182823.0
+      "price": 57589.6,
+      "net_gex": -178077.0
     },
     {
       "rank": 3,
-      "price": 59549.3,
-      "net_gex": -168160.0
+      "price": 59334.73,
+      "net_gex": 92465.0
     },
     {
       "rank": 4,
-      "price": 62297.73,
-      "net_gex": 137949.0
+      "price": 56717.03,
+      "net_gex": -64724.0
     },
     {
       "rank": 5,
-      "price": 58633.16,
-      "net_gex": -126293.0
+      "price": 58462.16,
+      "net_gex": -56384.0
     }
   ],
   "top_all": [
     {
       "rank": 1,
-      "price": 60465.45,
-      "net_gex": -21402246.0
+      "price": 57589.6,
+      "net_gex": -18087143.0
     },
     {
       "rank": 2,
-      "price": 58633.16,
-      "net_gex": -6611988.0
+      "price": 60207.3,
+      "net_gex": 5835685.0
     },
     {
       "rank": 3,
-      "price": 49471.73,
-      "net_gex": -5547036.0
+      "price": 55844.46,
+      "net_gex": -4578646.0
     },
     {
       "rank": 4,
-      "price": 59549.3,
-      "net_gex": -3854035.0
+      "price": 47118.76,
+      "net_gex": -4470874.0
     },
     {
       "rank": 5,
-      "price": 54968.59,
-      "net_gex": -3744505.0
+      "price": 45373.62,
+      "net_gex": -3232015.0
     },
     {
       "rank": 6,
-      "price": 56800.87,
-      "net_gex": -2982570.0
+      "price": 52354.18,
+      "net_gex": -3060921.0
     },
     {
       "rank": 7,
-      "price": 63213.87,
-      "net_gex": 2869814.0
+      "price": 58462.16,
+      "net_gex": 3043407.0
     },
     {
       "rank": 8,
-      "price": 69626.88,
-      "net_gex": 1750157.0
+      "price": 54099.32,
+      "net_gex": -2442816.0
     },
     {
       "rank": 9,
-      "price": 64130.02,
-      "net_gex": -1588654.0
+      "price": 56717.03,
+      "net_gex": -2426661.0
     },
     {
       "rank": 10,
-      "price": 57717.02,
-      "net_gex": -1093815.0
+      "price": 61952.44,
+      "net_gex": 1732352.0
     }
   ],
   "asset": "BTCUSD",
